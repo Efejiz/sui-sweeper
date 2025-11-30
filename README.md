@@ -1,6 +1,6 @@
 # Sui Sweeper 🧹 (NFT Wallet Cleaner for Sui Testnet)
 
-![Sui Sweeper Banner](https://raw.githubusercontent.com/sui-foundation/sui-move-intro-course/main/image-assets/sui-logo.png) <!-- Placeholder banner, replace with a real one! -->
+![Sui Sweeper Banner](./image/suisweeper.jpg)
 
 Sui Sweeper is a gamified tool designed to bring order to your NFT wallets on the Sui Testnet. With this application, you can easily identify unwanted (spam/scam) NFTs and permanently "burn" them from your wallet.
 
