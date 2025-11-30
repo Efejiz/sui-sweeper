@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-color: #7c3aed; /* Deep Purple */
+  --dot-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Fredoka', sans-serif;
+  overflow-x: hidden;
+  background-color: var(--bg-color);
+}
+
+/* Moving Grid Background */
+.cartoon-bg {
+  background-color: #8B5CF6;
+  background-image: 
+    linear-gradient(#7C3AED 2px, transparent 2px),
+    linear-gradient(90deg, #7C3AED 2px, transparent 2px);
+  background-size: 40px 40px;
+  animation: moveBackground 20s linear infinite;
+}
+
+@keyframes moveBackground {
+  0% { background-position: 0 0; }
+  100% { background-position: 40px 40px; }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+  border-left: 2px solid #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F472B6; /* Pink */
+  border: 3px solid #000;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #fff;
+}
+
+/* Utility for Hard Shadows */
+.shadow-hard {
+  box-shadow: 6px 6px 0px 0px #000000;
+}
+.shadow-hard-sm {
+  box-shadow: 3px 3px 0px 0px #000000;
+}
+.shadow-hard-lg {
+  box-shadow: 10px 10px 0px 0px #000000;
+}
+
+/* Text Outline */
+.text-outline {
+  text-shadow: 
+    2px 2px 0 #000,
+    -1px -1px 0 #000,  
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
